@@ -9,7 +9,8 @@ Unofficial; not affiliated with Malt.
 
 ## Install
 - **Any agent (Claude Code, Cursor, Codex…):** `npx skills add ArvtekEarn/malt-replies`
-- **Claude Code:** copy `skill/malt-replies/` to `~/.claude/skills/malt-replies/`.
+- **Claude Code plugin:** `/plugin install malt-replies --marketplace ArvtekEarn/arvtek-skills`
+- **Claude Code (manual):** copy `skill/malt-replies/` to `~/.claude/skills/malt-replies/`.
 - **Claude.ai / Claude desktop:** zip `skill/malt-replies/` and upload it under Settings → Capabilities → Skills.
 - Copy `profile.example.md` to `malt-profile.md` in your working folder and fill it in.
 

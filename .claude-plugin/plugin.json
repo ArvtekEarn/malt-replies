@@ -1,0 +1,24 @@
+{
+  "name": "malt-replies",
+  "displayName": "Malt Replies",
+  "version": "0.1.0",
+  "description": "Draft replies, quotes and follow-ups to client requests on Malt, in the client's language (FR, EN, ES, DE, NL, IT), with off-platform and scam flags and Malt fee maths. Unofficial.",
+  "author": {
+    "name": "ArvtekEarn",
+    "url": "https://github.com/ArvtekEarn"
+  },
+  "homepage": "https://github.com/ArvtekEarn/malt-replies",
+  "repository": "https://github.com/ArvtekEarn/malt-replies",
+  "license": "MIT",
+  "keywords": [
+    "freelance",
+    "malt",
+    "proposals",
+    "quotes",
+    "french",
+    "europe"
+  ],
+  "skills": [
+    "./skill/"
+  ]
+}
