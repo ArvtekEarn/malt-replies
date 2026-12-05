@@ -11,7 +11,7 @@ Unofficial; not affiliated with Malt.
 - **Any agent (Claude Code, Cursor, Codex…):** `npx skills add ArvtekEarn/malt-replies`
 - **Claude Code plugin:** `/plugin install malt-replies --marketplace ArvtekEarn/arvtek-skills`
 - **Claude Code (manual):** copy `skill/malt-replies/` to `~/.claude/skills/malt-replies/`.
-- **Claude.ai / Claude desktop:** zip `skill/malt-replies/` and upload it under Settings → Capabilities → Skills.
+- **Claude.ai (web, desktop app; Free plan too):** download [`malt-replies.zip`](https://github.com/ArvtekEarn/malt-replies/releases/latest/download/malt-replies.zip), then in Claude: Customize → Skills → **+** → Upload a skill. Code execution must be on (Settings → Capabilities). Paste your filled-in profile into the chat, or into a Project's instructions so it stays.
 - Copy `profile.example.md` to `malt-profile.md` in your working folder and fill it in.
 
 Then: "Here's a Malt message, help me answer: …"
