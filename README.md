@@ -11,16 +11,13 @@ Unofficial; not affiliated with Malt.
 - **Any agent (Claude Code, Cursor, Codex…):** `npx skills add ArvtekEarn/malt-replies`
 - **Claude Code plugin:** `/plugin install malt-replies --marketplace ArvtekEarn/arvtek-skills`
 - **Claude Code (manual):** copy `skill/malt-replies/` to `~/.claude/skills/malt-replies/`.
-- **Claude.ai (web, desktop app; Free plan too):** download [`malt-replies.zip`](https://github.com/ArvtekEarn/malt-replies/releases/latest/download/malt-replies.zip), then in Claude: Customize → Skills → **+** → Upload a skill. Code execution must be on (Settings → Capabilities). Paste your filled-in profile into the chat, or into a Project's instructions so it stays.
+- **Claude.ai (web, desktop app; Free plan too):** download [`malt-replies.zip`](https://github.com/ArvtekEarn/malt-replies/releases/latest/download/malt-replies.zip), then in Claude: Customize → Skills → **+** → Upload a skill. Paste your filled-in profile into the chat, or into a Project's instructions so it stays.
 - Copy `profile.example.md` to `malt-profile.md` in your working folder and fill it in.
 
 Then: "Here's a Malt message, help me answer: …"
 
-## The checker alone
-```
-python3 skill/malt-replies/scripts/malt_check.py brief.txt --rate 550 --days 10 --fee 10
-```
-Stdlib only, offline. Tests: `python3 -m unittest discover tests`.
+## About this version
+This edition runs no code: Claude does the brief, warning and quote checks itself, following `SKILL.md`.
 
 ## License
 MIT.

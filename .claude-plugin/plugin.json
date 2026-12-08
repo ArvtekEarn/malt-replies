@@ -1,7 +1,7 @@
 {
   "name": "malt-replies",
   "displayName": "Malt Replies",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Draft replies, quotes and follow-ups to client requests on Malt, in the client's language (FR, EN, ES, DE, NL, IT), with off-platform and scam flags and Malt fee maths. Unofficial.",
   "author": {
     "name": "ArvtekEarn",

@@ -13,20 +13,26 @@ Look for `malt-profile.md` in the working directory (template: `profile.example.
 If missing, ask only for what this reply needs: their skill for this brief, day rate, availability, first name.
 Never invent experience, clients, references or certifications the profile doesn't state.
 
-## 2. Run the checks
-Save the client's text to a temp file and run:
+## 2. Do the checks yourself
+Before drafting, read the client's text and write down:
 
-```
-python3 scripts/malt_check.py brief.txt --rate <day rate> --days <estimate> --fee <5-10>
-```
-
-`--days` only when the brief or the user gives an estimate; otherwise leave it out and give a low/high range in
-the quote outline (step 5), marked as your assumption. If the language guess is plainly wrong, rerun with `--lang`.
-
-It prints the language, what the brief is missing, warnings, and the quote maths
-(the Malt freelancer fee is 5-10 % excl. VAT depending on the client relationship; the exact figure is on the
-Malt quote screen, so use the user's figure if they know it, else 10 % as the cautious default).
-If there's no shell, do the same checks by reading the text.
+- **Language**: the one the client wrote in (FR, EN, ES, DE, NL, IT); answer in it.
+- **Warnings** (step 3):
+  - off-platform: an email address (other than an @malt one) or a phone number in the message; WhatsApp,
+    Telegram, Signal, Skype, WeChat; "outside Malt", "sans passer par Malt", "invoice me directly", "pay you
+    directly", "virement direct", "avoid the Malt fees / commission" (in any of the six languages);
+  - scam patterns: payment by cheque; you buy equipment or software from "our vendor"; a fee or deposit asked from
+    the freelancer (registration fee, training fee); crypto (USDT, bitcoin); an interview only by chat app.
+- **Missing from the brief** (skip this if there is a warning): which of these the client doesn't give:
+  budget (an amount in €, a TJM / day rate; "what's your budget?" asked by the client doesn't count), start date,
+  duration or deadline, remote or on-site, deliverables / scope / goal.
+- **Quote maths**, when you have the day rate and a number of days (from the brief or the user; otherwise give a
+  low/high range in the quote outline, step 5, marked as your assumption):
+  total excl. VAT = day rate × days; Malt fee = total × fee %; the freelancer receives total − fee.
+  The Malt freelancer fee is 5-10 % excl. VAT depending on the client relationship; the exact figure is on the
+  Malt quote screen, so use the user's figure if they know it, else 10 % as the cautious default. Show it in one
+  line, e.g. `10 d × 550 = 5,500.00 excl. VAT; Malt fee 10 % = 550.00; you receive 4,950.00 excl. VAT`.
+  Use a code tool for the sums if you have one; otherwise re-check them.
 
 ## 3. Handle warnings first
 - **Off-platform** (email, phone, WhatsApp/Telegram, "pay you directly", "avoid Malt fees"): not a scam by itself,
